@@ -2,19 +2,19 @@ This is an example setup on a fresh "Default Intermediate" installation.
 
 *  Edit the `home` template and add a new RockGrid field called `rockgriddemo`
 
-![image](/uploads/2a30a2df578a6032f886f5e0b217e423/image.png)
+![image](https://i.imgur.com/Oww5LnF.png)
 
 *  You'll find the new field on the `home` page edit screen:
 
-![image](/uploads/78f6993b6e77315ea5ea0c4a3e244582/image.png)
+![image](https://i.imgur.com/N02d52j.png)
 
 * Add data to your RockGrid: Open the `Details` tab and see the usage instructions.
 
-![image](/uploads/3b5a2f969cc749e7f2fc09f8ab59c5b2/image.png)
+![image](https://i.imgur.com/sZ2AaaQ.png)
 
 * Copy the example PHP code and you'll see data in your RockGrid:
 
-![image](/uploads/c5956f729dad9415fa591da6b7285fcd/image.png)
+![image](https://i.imgur.com/5p0ihyL.png)
 
 * Modify the Grid to your needs via JavaScript:
 
@@ -42,11 +42,11 @@ document.addEventListener('RockGridItemBeforeInit', function(e) {
   });
 });
 ```
-![image](/uploads/203846a640cc114bed6eb9e19e0f2488/image.png)
+![image](https://i.imgur.com/L9vsxhv.png)
 
 You can also add the Grid to the frontend: Just add `$page->rockgriddemo` to `home.php`:
 
-![image](/uploads/4ea45c9d0b46cca6b328783dfd817401/image.png)
+![image](https://i.imgur.com/kF9Efcj.png)
 
 Note that RockGrid is definitely intended to be used in the backend. I tried to make it easy to use it in the frontend as well, but some plugins are still not tested on the frontend and may need dependencies only available in the backend by default (like jQuery, for example).
 
